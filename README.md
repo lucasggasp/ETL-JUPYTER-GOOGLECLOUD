@@ -163,7 +163,7 @@ Verifique o caminho do arquivo `GBQ.json` ou configure a variável de ambiente.
 **Lucas Gomes**  
 - 🎓 Engenharia de Controle e Automação (FESA)
 - 💼 Estagiário - Santander Brasil
-- 📧 [Seu email ou LinkedIn]
+- 📧  lumicl44453@gmail.com
 
 ---
 
